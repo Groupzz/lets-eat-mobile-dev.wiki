@@ -20,6 +20,7 @@ This is an app for all those times you want to go out to eat, but you can't deci
 This project is currently only supported by one developer as a side project.  Updates will be sporatic
 
 If you notice a serious issue, email the details to: bretttomita@gmail.com
+
 ### Current: 7/17/2020
 New Features:
   - Accounts can be created using Google Auth's 'Sign In With Google'.  Choosing to sign in with Google will automatically create an account for you using your name and gmail address.  If you already created an account with your gmail address and choose sign in with Google, your Google credentials will be merged with your existing account.  Saved restaurants and friends will not be lost, however the user's unique identifier we use to manage users in groups will be changed meaning the user will have to be re-added to all groups.  This should not affect saved restaurants or friends.
