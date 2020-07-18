@@ -9,7 +9,7 @@ https://play.google.com/store/apps/details?id=lets_eat.project
 ## About The App
 This is an app for all those times you want to go out to eat, but you can't decide where. Maybe you're with friends and you each want something different and can't agree on a place. With Let's Eat!, the decision is taken care of for you and you can be on your way to delicious food in seconds! Simply tell the app what you're in the mood for, and the app will find the best restaurants around you, and suggest one that satisfies your preferences. You can also coordinate and chat with groups in real-time within the app!
 
-  #### Privacy
+#### Privacy
 - All data users provide to us is encrypted before being stored in our database.  The only information Google Auth gives us when you sign in with google is your gmail address and the public name linked to your gmail account.
 
 - While location services are required to utilize most app features, none of your location data is ever logged anywhere or shared with anyone
